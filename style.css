@@ -1,0 +1,415 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background-color: #896c6c5d;
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #896c6c;
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: #503e3e;
+}
+
+header {
+  background-color: #896c6c;
+  padding: 1%;
+  text-align: center;
+  width: 100%;
+}
+
+header a {
+  color: white;
+  text-decoration: none;
+  text-transform: uppercase;
+  font-size: 70%;
+  font-family: Raleway;
+  font-weight: 600;
+}
+
+header a:hover {
+  text-decoration: underline;
+}
+
+main {
+  width: 100%;
+  height: fit-content;
+  background-color: #f5fae1;
+  padding-bottom: 4%;
+}
+
+main .header-nav {
+  width: 100%;
+  background-color: #f5fae1;
+  display: flex;
+  height: fit-content;
+  position: sticky;
+  top: 0%;
+  z-index: 2000;
+}
+
+main .header-nav ul {
+  list-style: none;
+}
+
+main .header-nav ul {
+  display: flex;
+  align-items: center;
+}
+
+main .header-nav .right-list li {
+  width: 9%;
+  text-align: center;
+  padding: 2%;
+}
+
+main .header-nav .right-list li a {
+  color: #896c6c;
+  text-decoration: none;
+  text-transform: capitalize;
+  font-family: "Quicksand", sans-serif;
+  letter-spacing: 0;
+  font-weight: 500;
+  font-size: 90%;
+}
+
+main .header-nav .right-list li a img {
+  width: 200%;
+  margin-left: 20%;
+}
+
+main .header-nav .left-list li a img {
+  width: 40%;
+}
+main .form {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: fit-content;
+  margin-top: 10%;
+  margin-bottom: 10%;
+}
+
+main form {
+  border: 1px solid #896c6c;
+  width: 46%;
+  padding: 3%;
+  position: relative;
+}
+
+main .form form p {
+  color: #896c6c;
+  text-transform: capitalize;
+  font-family: "Quicksand", sans-serif;
+  letter-spacing: 0;
+  text-align: center;
+  font-weight: 500;
+}
+
+main .form form h2 {
+  color: #896c6c;
+  text-align: center;
+  text-transform: capitalize;
+  font-size: 290%;
+  font-family: "Libertinus Serif Display", system-ui;
+}
+
+main .form form .input input {
+  padding: 4%;
+  width: 98%;
+  background-color: transparent;
+  border-radius: 4px;
+  border: 1px solid #896c6c;
+  position: relative;
+}
+
+main .form form .input {
+  position: relative;
+  padding: 3%;
+}
+
+main .form form .input label {
+  visibility: hidden;
+  margin-left: 2%;
+  color: #896c6c;
+  background-color: #f5fae1;
+  padding: 1%;
+  text-transform: capitalize;
+  font-family: "Quicksand", sans-serif;
+  font-weight: 500;
+  font-size: 80%;
+  position: absolute;
+  top: -2%;
+  left: 3%;
+  z-index: 1999;
+}
+
+main .form form .input input:focus + label {
+  visibility: visible;
+}
+
+main .form form .input input::placeholder {
+  color: #896c6c;
+  font-size: 110%;
+  text-transform: capitalize;
+  font-family: "Quicksand", sans-serif;
+  font-weight: 500;
+}
+
+main .form .input input:focus::placeholder {
+  visibility: hidden;
+}
+
+main .form .input input:focus {
+  outline: solid 2px #896c6c;
+  border: none;
+}
+
+main .form .check-box {
+  width: 100%;
+  position: relative;
+}
+
+main .form .check-box input {
+  margin-top: 7%;
+  margin-left: 3%;
+  visibility: hidden;
+  position: relative;
+}
+
+main .form .check-box input + label {
+  color: #896c6c;
+  font-family: "Quicksand", sans-serif;
+  font-weight: 500;
+  font-size: 85%;
+  margin-left: 4%;
+}
+
+main .form .cheack-box input[type="checkbox"] {
+  width: 25px;
+  height: 25px;
+}
+
+main .form .check-box input::before {
+  content: "";
+  width: 110%;
+  height: 110%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  border: 1px solid rgb(82, 83, 82);
+  border-radius: 3px;
+  background-color: white;
+  visibility: visible;
+}
+
+main .form .check-box input:checked:before {
+  content: "✔";
+  background-color: rgba(181, 221, 181, 0.397);
+  border-color: rgb(46, 107, 46);
+  color: rgb(46, 107, 46);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+main .form form button {
+  background-color: #896c6c;
+  width: 93%;
+  margin: 3%;
+  color: #f5fae1;
+  border: none;
+  outline: none;
+  padding: 3%;
+  font-family: "Quicksand", sans-serif;
+  font-weight: 500;
+  font-size: 100%;
+  text-transform: uppercase;
+  margin-top: 6%;
+  border-radius: 4px;
+}
+
+main .form form button:hover {
+  cursor: pointer;
+  background-color: #6b5454;
+}
+
+main .form form a {
+  margin: 2%;
+  color: #896c6c;
+  font-family: "Quicksand", sans-serif;
+  font-weight: 500;
+  font-size: 100%;
+  text-transform: capitalize;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+main .form form a:hover {
+  color: #c2a8a8;
+}
+
+footer {
+  width: 100%;
+  height: fit-content;
+  padding: 3%;
+  background-color: #896c6c;
+  color: #f5fae1;
+  font-family: "Quicksand", sans-serif;
+  font-weight: 500;
+  font-size: 100%;
+}
+
+footer img {
+  width: 10%;
+}
+
+footer .foot-up {
+  display: grid;
+  padding: 2%;
+  width: 100%;
+  grid-template-columns: repeat(4, auto);
+  grid-template-rows: repeat(2, auto);
+  justify-content: space-between;
+}
+
+footer .foot-up .left-side .logo-p {
+  grid-column-start: 1;
+  grid-column-end: 3;
+  font-family: "Libertinus Serif Display";
+  font-size: 200%;
+  width: 90%;
+}
+
+footer .foot-up .left-side .logo-p img[alt="logo"] {
+  width: 60%;
+}
+
+footer .foot-up .left-side .logo-p button {
+  background-color: #e5beb5;
+  color: #896c6c;
+  border: none;
+  border-radius: 2px;
+  padding: 2.5%;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  width: 52%;
+  font-size: 50%;
+  font-weight: 700;
+  font-family: "Quicksand", sans-serif;
+}
+
+footer .foot-up .left-side .logo-p button:hover {
+  cursor: pointer;
+}
+
+footer .foot-up .left-side .logo-p button img {
+  width: 15%;
+}
+
+footer .foot-up .right-side {
+  display: grid;
+  grid-template-columns: repeat(2, auto);
+  gap: 20%;
+}
+
+footer .foot-up .right-side .members-links,
+footer .foot-up .right-side .company-links,
+footer .foot-up .right-side .partners-links {
+  display: flex;
+  flex-direction: column;
+}
+
+footer .foot-up .right-side .partners-links,
+footer .foot-up .right-side .social-links {
+  margin-top: -50%;
+}
+
+footer .foot-up .right-side .partners-links {
+  margin-top: -120%;
+}
+
+footer .foot-up .right-side h3 {
+  text-transform: uppercase;
+  font-size: 85%;
+}
+
+footer .foot-up .right-side a {
+  color: #f5fae1;
+  text-decoration: none;
+  font-size: 82%;
+  text-transform: capitalize;
+  margin-bottom: 9%;
+  width: 100%;
+}
+
+footer .foot-up .right-side a img {
+  padding: 1%;
+  width: 12%;
+}
+
+footer .foot-up .right-side a:hover {
+  text-decoration: underline;
+}
+
+footer .foot-bottom p {
+  width: 50%;
+  margin-left: 2%;
+  font-size: 85%;
+  margin-top: 2%;
+  margin-bottom: 5%;
+}
+
+@media (max-width: 960px) {
+  main .header-nav ul {
+    visibility: hidden;
+    height: 40px;
+  }
+
+  main .header-nav .right-list li a img {
+    width: 100px;
+    margin: 100%;
+    margin-left: -1200%;
+    visibility: visible;
+  }
+
+  main .header-nav .list-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+  }
+
+  main .header-nav .list-icon div {
+    width: 25px;
+    height: 3px;
+    background-color: #896c6c;
+    margin: 2px;
+    margin-right: 30px;
+    border-radius: 5px;
+  }
+
+  main .header-nav .list-icon div:hover {
+    cursor: pointer;
+  }
+
+  
+}
